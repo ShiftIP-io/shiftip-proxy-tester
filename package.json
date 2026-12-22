@@ -1,0 +1,17 @@
+{
+  "name": "shiftip-proxy-tester",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to parse proxy strings and measure TCP latency.",
+  "homepage": "https://shiftip.io/proxy-tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShiftIP-io/shiftip-proxy-tester.git"
+  },
+  "bin": {
+    "shiftip-proxy-tester": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
